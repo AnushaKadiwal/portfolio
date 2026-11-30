@@ -28,7 +28,7 @@ This site uses relative asset paths and can be served from a GitHub Pages projec
 - Edit text and sections in `index.html`.
 - Update colors, spacing, and responsive styles in `styles.css`.
 - Update the menu, contact mailto form, and small interactions in `script.js`.
-- Replace `assets/documents/Anusha-Ali-Resume.docx` and `assets/documents/Anusha-Ali-Resume.pdf` with the latest resume in both formats, retaining the same paths or updating the download links in `index.html`.
+- Replace `assets/documents/Anusha-Ali-Resume.docx` and `assets/documents/Anusha-Ali-Resume.pdf` with the latest resume in both formats, retaining the same paths or updating the links in `index.html`. The PDF opens in a new tab; the editable DOCX downloads.
 - Add completed projects to the projects section. Include public repository/demo links only when they are available and verified.
 - Add certificates and other supporting documents to `assets/documents/` and link to them from the education section when provided.
 - The contact form opens the visitor's configured email application; it does not transmit form data to a server.
@@ -37,7 +37,7 @@ This site uses relative asset paths and can be served from a GitHub Pages projec
 
 ## Content and rubric checklist
 
-- **Profile:** Name, program-specific introduction, co-op goal, contact call to action, and resume download.
+- **Profile:** Name, program-specific introduction, co-op goal, contact call to action, and resume access.
 - **Skills / resume:** Resume-based technical categories, employment history, and direct resume access.
 - **Work samples:** CounterApp details and its AWS implementation; missing public project URLs are disclosed rather than fabricated.
 - **Education & acknowledgements:** Current postgraduate program, bachelor's degree, expected certification, and a note identifying supporting documents that were not supplied.
