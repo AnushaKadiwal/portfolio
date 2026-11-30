@@ -166,8 +166,6 @@ h2 span { color: var(--blue); }
 .project-info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-top: 18px; border-top: 1px solid #edf1f5; }
 .project-info-grid h4 { margin-bottom: 7px; font-family: "Avenir Next", Avenir, sans-serif; font-size: 19.2px; }
 .project-info-grid p { margin: 0; color: #445571; font-size: 18px; line-height: 1.7; overflow-wrap: anywhere; }
-.project-note { display: flex; align-items: center; gap: 8px; margin-top: 20px; padding: 9px 11px; border-radius: 8px; background: #f7f9fc; color: #445571; font-size: 16.8px; }
-.project-note span { width: 15px; height: 15px; display: grid; place-items: center; border: 1px solid #aebbd0; border-radius: 50%; font-size: 10.8px; }
 .education-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .7fr); gap: 20px; }
 .education-main { display: grid; gap: 12px; }
 .education-card { position: relative; display: grid; grid-template-columns: 44px 1fr auto; align-items: start; gap: 15px; padding: 21px; border: 1px solid #e2e9f2; border-radius: 14px; background: #fff; }
@@ -186,12 +184,6 @@ h2 span { color: var(--blue); }
 .credential-card h3 { margin-bottom: 12px; font-size: 22.8px; line-height: 1.4; letter-spacing: -.03em; }
 .credential-status { margin-bottom: 8px; color: #25578e; font-size: 18px; font-weight: 700; }
 .credential-note { margin: 0; color: #445571; font-size: 18px; }
-.document-note { display: flex; align-items: center; gap: 15px; margin-top: 21px; padding: 18px 20px; border: 1px solid #e2e9f2; border-radius: 13px; background: #fff; }
-.document-note-icon { width: 34px; height: 34px; display: grid; flex: none; place-items: center; border-radius: 10px; background: #f0f5fb; color: #6886a9; font-size: 21.6px; }
-.document-note div:nth-child(2) { flex: 1; }
-.document-note h3 { margin-bottom: 3px; font-size: 20.4px; }
-.document-note p { margin: 0; color: #445571; font-size: 18px; line-height: 1.6; }
-.document-note .button { min-height: 44px; padding: 8px 11px; font-size: 16.8px; }
 
 .contact-section { background: #f6f9fd; }
 .contact-layout { display: grid; grid-template-columns: 1fr .76fr; align-items: center; gap: 100px; }
@@ -255,9 +247,6 @@ h2 span { color: var(--blue); }
   .project-details { padding: 25px 22px; }
   .education-card { grid-template-columns: 40px 1fr; }
   .education-card .current-label { grid-column: 2; justify-self: start; }
-  .document-note { align-items: flex-start; flex-wrap: wrap; }
-  .document-note div:nth-child(2) { min-width: calc(100% - 60px); }
-  .document-note .button { margin-left: 49px; }
   .contact-layout { gap: 30px; }
   .footer-content { flex-wrap: wrap; }
   .footer-content p { order: 2; width: 100%; }
