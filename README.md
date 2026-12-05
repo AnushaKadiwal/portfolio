@@ -33,12 +33,12 @@ This site uses relative asset paths and can be served from a GitHub Pages projec
 - Add completed projects to the projects section. Include public repository/demo links only when they are available and verified.
 - Add certificates and other supporting documents to `assets/documents/` and link to them from the education section when provided.
 - The contact form opens the visitor's configured email application; it does not transmit form data to a server.
-- No LinkedIn or GitHub profile URLs were listed in the supplied resume, so the page does not display placeholder social links.
+- The home section links to the LinkedIn profile.
 - The AWS Certified Solutions Architect — Associate credential is identified as expected in January 2027, not as completed.
 
 ## Content and rubric checklist
 
-- **Profile:** Name, program-specific introduction, co-op goal, contact call to action, and resume access.
+- **Profile:** Name, program-specific introduction, co-op goal, cloud illustration, contact call to action, resume, and LinkedIn links.
 - **Skills / resume:** Resume-based technical categories, employment history, and direct resume access.
 - **Work samples:** CounterApp details and its AWS implementation.
 - **Education & acknowledgements:** Current postgraduate program, bachelor's degree, expected certification, and password-protected transcript.
