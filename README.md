@@ -28,7 +28,7 @@ This site uses relative asset paths and can be served from a GitHub Pages projec
 - Edit text and sections in `index.html`.
 - Update colors, spacing, and responsive styles in `styles.css`.
 - Update the menu, contact mailto form, and small interactions in `script.js`.
-- Replace `assets/documents/Anusha-Ali-Resume.pdf` with the latest resume, retaining the same path or updating the links in `index.html`. The PDF opens in a new tab.
+- The resume links to `assets/documents/Anusha_Ali-Co-op_Resume.pdf` and opens in a new tab.
 - The education section links to the password-protected transcript at `assets/documents/university_transcript-protected.pdf`. Visitors can request the password by email.
 - Add completed projects to the projects section. Include public repository/demo links only when they are available and verified.
 - Add certificates and other supporting documents to `assets/documents/` and link to them from the education section when provided.
@@ -44,4 +44,4 @@ This site uses relative asset paths and can be served from a GitHub Pages projec
 - **Education & acknowledgements:** Current postgraduate program, bachelor's degree, expected certification, and password-protected transcript.
 - **Overall impression:** Responsive light design, keyboard-accessible navigation, mobile menu, smooth section navigation, subtle motion with reduced-motion support, contact mailto flow, and back-to-top controls.
 
-The site has not been deployed from this local folder. Follow the GitHub Pages steps above to publish it.
+The portfolio is published at <https://anushakadiwal.github.io/portfolio/>.
